@@ -65,6 +65,11 @@
     "cat": "ai"
   },
   {
+    "name": "Complex-adaptive system",
+    "url": "https://library.growth-memo.com/p/complex-adaptive-system",
+    "cat": "foundations"
+  },
+  {
     "name": "Crawl logs",
     "url": "https://library.growth-memo.com/p/crawl-logs",
     "cat": "seo"
@@ -113,6 +118,11 @@
     "name": "Google Bard",
     "url": "https://library.growth-memo.com/p/google-bard",
     "cat": "ai"
+  },
+  {
+    "name": "Google Dance",
+    "url": "https://library.growth-memo.com/p/google-dance",
+    "cat": "seo"
   },
   {
     "name": "Google SGE (Search Generative Experience)",
@@ -193,6 +203,11 @@
     "name": "Open weight large language model (LLM)",
     "url": "https://library.growth-memo.com/p/open-weight-large-language-model-llm",
     "cat": "ai"
+  },
+  {
+    "name": "Parametric knowledge optimization",
+    "url": "https://library.growth-memo.com/p/parametric-knowledge-optimization",
+    "cat": "foundations"
   },
   {
     "name": "PR SEO",

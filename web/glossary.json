@@ -20,9 +20,19 @@
     "cat": "ai"
   },
   {
+    "name": "AI clicks",
+    "url": "https://library.growth-memo.com/p/ai-clicks",
+    "cat": "ai"
+  },
+  {
     "name": "AI mention (also referred to as brand mention)",
     "url": "https://library.growth-memo.com/p/ai-mentions-brand-mentions",
     "cat": "ai"
+  },
+  {
+    "name": "AI shortlist",
+    "url": "https://library.growth-memo.com/p/ai-shortlist",
+    "cat": "behavior"
   },
   {
     "name": "AI tokens",
@@ -105,6 +115,11 @@
     "cat": "ai"
   },
   {
+    "name": "Generative engine optimization (GEO)",
+    "url": "https://library.growth-memo.com/p/generative-engine-optimization-geo",
+    "cat": "ai"
+  },
+  {
     "name": "Generator",
     "url": "https://library.growth-memo.com/p/generator",
     "cat": "ai"
@@ -138,6 +153,11 @@
     "name": "Human test-retest consistency",
     "url": "https://library.growth-memo.com/p/human-test-retest-consistency",
     "cat": "ai"
+  },
+  {
+    "name": "Integrators vs aggregators",
+    "url": "https://library.growth-memo.com/p/integrators-vs-aggregators",
+    "cat": "foundations"
   },
   {
     "name": "Inventory indexation",
@@ -183,6 +203,11 @@
     "name": "Microsoft Prometheus",
     "url": "https://library.growth-memo.com/p/microsoft-prometheus",
     "cat": "ai"
+  },
+  {
+    "name": "Navigational queries",
+    "url": "https://library.growth-memo.com/p/navigational-queries",
+    "cat": "seo"
   },
   {
     "name": "NEG SEO",
@@ -345,6 +370,11 @@
     "cat": "seo"
   },
   {
+    "name": "Training cutoff",
+    "url": "https://library.growth-memo.com/p/training-cutoff",
+    "cat": "foundations"
+  },
+  {
     "name": "Training data",
     "url": "https://library.growth-memo.com/p/training-data",
     "cat": "foundations"
@@ -388,6 +418,11 @@
     "name": "What is Answer Engine Optimization?",
     "url": "https://library.growth-memo.com/p/what-is-answer-engine-optimization",
     "cat": "ai"
+  },
+  {
+    "name": "Zero-click search",
+    "url": "https://library.growth-memo.com/p/zero-click-search",
+    "cat": "seo"
   },
   {
     "name": "Zero-volume search queries",

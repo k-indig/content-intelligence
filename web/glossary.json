@@ -65,13 +65,28 @@
     "cat": "ai"
   },
   {
+    "name": "Brand-linked citation",
+    "url": "https://library.growth-memo.com/p/brand-linked-citation",
+    "cat": "ai"
+  },
+  {
     "name": "Chunking",
     "url": "https://library.growth-memo.com/p/chunking",
     "cat": "ai"
   },
   {
+    "name": "Citation churn",
+    "url": "https://library.growth-memo.com/p/citation-churn",
+    "cat": "ai"
+  },
+  {
     "name": "Citation Rate",
     "url": "https://library.growth-memo.com/p/citation-rate",
+    "cat": "ai"
+  },
+  {
+    "name": "Citation share",
+    "url": "https://library.growth-memo.com/p/citation-share",
     "cat": "ai"
   },
   {
@@ -195,6 +210,11 @@
     "cat": "seo"
   },
   {
+    "name": "Mention share",
+    "url": "https://library.growth-memo.com/p/mention-share",
+    "cat": "ai"
+  },
+  {
     "name": "Microagents",
     "url": "https://library.growth-memo.com/p/microagents",
     "cat": "ai"
@@ -202,6 +222,11 @@
   {
     "name": "Microsoft Prometheus",
     "url": "https://library.growth-memo.com/p/microsoft-prometheus",
+    "cat": "ai"
+  },
+  {
+    "name": "Model release",
+    "url": "https://library.growth-memo.com/p/model-release",
     "cat": "ai"
   },
   {
